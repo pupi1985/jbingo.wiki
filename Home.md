@@ -1,5 +1,6 @@
 #### jBingo
 
-Here are some screenshots:
+Here are some useful links:
 
  *  [Screenshots](./Screenshots)
+ *  [Hotkeys](./Hotkeys)
